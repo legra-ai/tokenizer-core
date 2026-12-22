@@ -102,6 +102,6 @@ jobs:
     runs-on: ubuntu-24.04
     permissions: {}
     steps:
-      - uses: legra-ai/github-actions/.github/actions/require-ci-success@385703daa9284417c34d977e557b011ff7df15ed
+      - uses: legra-ai/github-actions/.github/actions/require-ci-success@bd7f5b1272d5999b9209aabd0c5d6e2266737754
         with:
           results: ${{ toJSON(needs) }}
